@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://c6ebeu38am2ao"]
+
+[ext_resource type="Texture2D" uid="uid://bpi31fb5ta8h0" path="res://assets/blurRock.png" id="1_o0qsl"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_68h2w"]
+radius = 13.038404
+
+[node name="Rock" type="StaticBody2D" unique_id=1081853073]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1572975057]
+shape = SubResource("CircleShape2D_68h2w")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1949621459]
+texture = ExtResource("1_o0qsl")
